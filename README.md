@@ -18,9 +18,6 @@ If you want to copy examples from the Kubernetes documentation or migrate existi
   - [Convert a Helm chart to Terraform](#convert-a-helm-chart-to-terraform)
   - [Convert a directory tree of manifests to Terraform](#convert-a-directory-tree-of-manifests-to-terraform)
 
-## Demo
-
-[<img src="https://asciinema.org/a/jSmyAg4Ar6EcwKCTCXN8iAJM2.svg" width="250">](https://asciinema.org/a/jSmyAg4Ar6EcwKCTCXN8iAJM2)
 
 ## Features
 
